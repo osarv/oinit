@@ -1,8 +1,8 @@
 {
-  "versionCode": 1949,
-  "versionName": "0.1.1949",
-  "apk": "oagent-1949.apk.enc",
-  "sha256": "c8e10c3e31949e7571635604ec53938f207982eb5950ee5d7044abfcc28ed3a3",
+  "versionCode": 1957,
+  "versionName": "0.1.1957",
+  "apk": "oagent-1957.apk.enc",
+  "sha256": "9da0eb19980a162f598e7500e3ec07e125fcea44f15d1508800bbaa887cfeb12",
   "size": 2933774,
-  "notes": "Core: API answers written straight to the socket, not queued whole (the jobs list kept a copy per request); devices frame rebuilt only on change"
+  "notes": "Core: a send queue that never empties at once compacted past 1 MB taken (its buffer no longer grows with all ever queued)"
 }

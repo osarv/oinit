@@ -1,8 +1,8 @@
 {
-  "versionCode": 1949,
-  "versionName": "0.1.1949",
-  "exe": "OAgent-1949.exe.enc",
-  "sha256": "7f422526a8e5309e5b369a3801b01aee94ed6778016b68d15357a4cf5c74edee",
+  "versionCode": 1957,
+  "versionName": "0.1.1957",
+  "exe": "OAgent-1957.exe.enc",
+  "sha256": "964a8301366012ba8eac3ccb9df5584b173073a95ade93d49eeb72d2a6d8bdaf",
   "size": 7053824,
-  "notes": "Phone: release 0.1.1949 (from 4c57f13f, olang master 0529233, 0 bl mulAdd): the Pi core no longer keeps a copy of every API answer (its second memory leak)"
+  "notes": "Phone: release 0.1.1957 (from 67a90a5e, olang master 0529233, 0 bl mulAdd): the Pi core's send queues reuse their buffers (its third memory leak: large API answers); audit keeps 2000 characters of a request body"
 }
