@@ -1,8 +1,8 @@
 {
-  "versionCode": 1933,
-  "versionName": "0.1.1933",
-  "apk": "oagent-1933.apk.enc",
-  "sha256": "64ae6f2b7eb640569b80bfc418bae5e4934e7d514bb9c94685443696f005171f",
-  "size": 2929678,
-  "notes": "Devices: the agent's device tools (list_devices, send_to_device, run_on_device, send_to_claude) and the core's inbox; Stop shows at once after a send"
+  "versionCode": 1937,
+  "versionName": "0.1.1937",
+  "apk": "oagent-1937.apk.enc",
+  "sha256": "83187d6337a607e37670cd9439248141598f6bf67d5a3b5c91aff9aa0d4618e7",
+  "size": 2933774,
+  "notes": "Desktop: the image server in a job that ends it with OAgent"
 }

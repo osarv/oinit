@@ -1,8 +1,8 @@
 {
-  "versionCode": 1933,
-  "versionName": "0.1.1933",
-  "exe": "OAgent-1933.exe.enc",
-  "sha256": "8642056bf6d3c898905d9d93493f68ca78ecc8a0b297c3f6066d2343de5f90c6",
-  "size": 7046656,
-  "notes": "Phone: release 0.1.1933 (from 4ff6edc2, olang master 0529233, 0 bl mulAdd): the agent can use the linked devices itself (send to a device, run there, leave a note for Claude); Stop shows at once after sending, dictated or typed"
+  "versionCode": 1937,
+  "versionName": "0.1.1937",
+  "exe": "OAgent-1937.exe.enc",
+  "sha256": "5b89bd386629fc18a11114d6a4ceae6809f673d7d5780b6408d777feff16beb6",
+  "size": 7067136,
+  "notes": "Phone: release 0.1.1937 (from 19c71ec6, olang master 0529233, 0 bl mulAdd): links and pictures in the chat open in the document viewer, pictures shown in the chat on every device; one image server a PC, let go two minutes after the last picture; device tools for the agent; Stop at once after sending"
 }
