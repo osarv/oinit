@@ -1,8 +1,8 @@
 {
-  "versionCode": 1937,
-  "versionName": "0.1.1937",
-  "apk": "oagent-1937.apk.enc",
-  "sha256": "83187d6337a607e37670cd9439248141598f6bf67d5a3b5c91aff9aa0d4618e7",
+  "versionCode": 1941,
+  "versionName": "0.1.1941",
+  "apk": "oagent-1941.apk.enc",
+  "sha256": "c4161cbbf9200f4620a7cfef0ecb6b1b5c3a097d8f556e7eddcf87523a57bf02",
   "size": 2933774,
-  "notes": "Desktop: the image server in a job that ends it with OAgent"
+  "notes": "Core: memory - sent-frame globals kept as hashes, the merge's file versions copied out of their parse; a core past 1 GB resident restarts when no turn runs"
 }
