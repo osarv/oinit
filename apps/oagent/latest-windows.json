@@ -1,8 +1,8 @@
 {
-  "versionCode": 1945,
-  "versionName": "0.1.1945",
-  "exe": "OAgent-1945.exe.enc",
-  "sha256": "c526696845514b0e204e2a9062d8cf96e2d7bcf735acd392e9c091567e4963ad",
+  "versionCode": 1949,
+  "versionName": "0.1.1949",
+  "exe": "OAgent-1949.exe.enc",
+  "sha256": "7f422526a8e5309e5b369a3801b01aee94ed6778016b68d15357a4cf5c74edee",
   "size": 7053824,
-  "notes": "Phone: release 0.1.1945 (from a8cb2fb0, olang master 0529233, 0 bl mulAdd): the Pi core's memory leak fixed (ops read in place, merges copy no file contents)"
+  "notes": "Phone: release 0.1.1949 (from 4c57f13f, olang master 0529233, 0 bl mulAdd): the Pi core no longer keeps a copy of every API answer (its second memory leak)"
 }

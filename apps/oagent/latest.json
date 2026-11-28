@@ -1,8 +1,8 @@
 {
-  "versionCode": 1945,
-  "versionName": "0.1.1945",
-  "apk": "oagent-1945.apk.enc",
-  "sha256": "4cf836b7bd86e1d3e880d5fdf1370d707ef3fd58f82c610a3507dc3a2616b9d5",
+  "versionCode": 1949,
+  "versionName": "0.1.1949",
+  "apk": "oagent-1949.apk.enc",
+  "sha256": "c8e10c3e31949e7571635604ec53938f207982eb5950ee5d7044abfcc28ed3a3",
   "size": 2933774,
-  "notes": "Core: ops read by reference, Files holds no file bytes - the memory growth per merge is gone (+17 MB to +2.6 MB over 200 jobs with a 600 KB file)"
+  "notes": "Core: API answers written straight to the socket, not queued whole (the jobs list kept a copy per request); devices frame rebuilt only on change"
 }
