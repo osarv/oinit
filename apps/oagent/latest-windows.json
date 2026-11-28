@@ -1,8 +1,8 @@
 {
-  "versionCode": 1926,
-  "versionName": "0.1.1926",
-  "exe": "OAgent-1926.exe.enc",
-  "sha256": "008ae1d8d2af6876d529e5aac4af6e0f18205d1914cdd6eed1e17065862dd790",
-  "size": 7037952,
-  "notes": "Phone: release 0.1.1926 (from d57e66ca, olang master 0529233, 0 bl mulAdd): pictures drawn on the PC: the agent's generate_image tool, run by oann-image's server mode on the GPU"
+  "versionCode": 1929,
+  "versionName": "0.1.1929",
+  "exe": "OAgent-1929.exe.enc",
+  "sha256": "53d0080aef77e01633c74bbeddbf26584cb862cc29a13dce33403d16f30527de",
+  "size": 7040512,
+  "notes": "Phone: release 0.1.1929 (from 1ffc90a0, olang master 0529233, 0 bl mulAdd): the PC app's link to the core no longer hangs on a large frame (messages typed after it never went); pictures drawn on the PC (generate_image)"
 }
