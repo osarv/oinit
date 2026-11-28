@@ -1,0 +1,8 @@
+{
+  "versionCode": 67,
+  "versionName": "0.1.67",
+  "exe": "OTerm-67.exe",
+  "sha256": "81a24bbf7a7e76684292c9729da08d4efd625984fc69b015aca6925f21d44d77",
+  "size": 2236416,
+  "notes": "Installer and self-update, new logo, Cascadia Mono, deeper colours on black"
+}
