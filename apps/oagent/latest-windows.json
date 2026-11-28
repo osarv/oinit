@@ -1,8 +1,8 @@
 {
-  "versionCode": 1941,
-  "versionName": "0.1.1941",
-  "exe": "OAgent-1941.exe.enc",
-  "sha256": "57e9c1fb96ad4c99437802e94b2e395f92438c38d7e18fb3b7e0d589885bc8cf",
-  "size": 7067136,
-  "notes": "Phone: release 0.1.1941 (from 5e849ca2, olang master 0529233, 0 bl mulAdd): the Pi core restarts itself between turns if it grows past 1 GB (a memory leak is being traced), two small leaks fixed"
+  "versionCode": 1945,
+  "versionName": "0.1.1945",
+  "exe": "OAgent-1945.exe.enc",
+  "sha256": "c526696845514b0e204e2a9062d8cf96e2d7bcf735acd392e9c091567e4963ad",
+  "size": 7053824,
+  "notes": "Phone: release 0.1.1945 (from a8cb2fb0, olang master 0529233, 0 bl mulAdd): the Pi core's memory leak fixed (ops read in place, merges copy no file contents)"
 }

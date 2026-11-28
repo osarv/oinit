@@ -1,8 +1,8 @@
 {
-  "versionCode": 1941,
-  "versionName": "0.1.1941",
-  "apk": "oagent-1941.apk.enc",
-  "sha256": "c4161cbbf9200f4620a7cfef0ecb6b1b5c3a097d8f556e7eddcf87523a57bf02",
+  "versionCode": 1945,
+  "versionName": "0.1.1945",
+  "apk": "oagent-1945.apk.enc",
+  "sha256": "4cf836b7bd86e1d3e880d5fdf1370d707ef3fd58f82c610a3507dc3a2616b9d5",
   "size": 2933774,
-  "notes": "Core: memory - sent-frame globals kept as hashes, the merge's file versions copied out of their parse; a core past 1 GB resident restarts when no turn runs"
+  "notes": "Core: ops read by reference, Files holds no file bytes - the memory growth per merge is gone (+17 MB to +2.6 MB over 200 jobs with a 600 KB file)"
 }
