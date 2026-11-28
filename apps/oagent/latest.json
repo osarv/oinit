@@ -1,8 +1,8 @@
 {
-  "versionCode": 1929,
-  "versionName": "0.1.1929",
-  "apk": "oagent-1929.apk.enc",
-  "sha256": "9b67ac37fe619d124772cae8fc3443d7a82b1fcaf9c8243a2bb9dd3bec8ec252",
-  "size": 2925582,
-  "notes": "Desktop: the core link's frames handed to the window in pieces, the window woken after each (a frame bigger than the pipe hung the link thread: nothing typed after it reached the core); every message sent logged on both sides"
+  "versionCode": 1933,
+  "versionName": "0.1.1933",
+  "apk": "oagent-1933.apk.enc",
+  "sha256": "64ae6f2b7eb640569b80bfc418bae5e4934e7d514bb9c94685443696f005171f",
+  "size": 2929678,
+  "notes": "Devices: the agent's device tools (list_devices, send_to_device, run_on_device, send_to_claude) and the core's inbox; Stop shows at once after a send"
 }
