@@ -1,8 +1,8 @@
 {
-  "versionCode": 1957,
-  "versionName": "0.1.1957",
-  "apk": "oagent-1957.apk.enc",
-  "sha256": "9da0eb19980a162f598e7500e3ec07e125fcea44f15d1508800bbaa887cfeb12",
-  "size": 2933774,
-  "notes": "Core: a send queue that never empties at once compacted past 1 MB taken (its buffer no longer grows with all ever queued)"
+  "versionCode": 1971,
+  "versionName": "0.1.1971",
+  "apk": "oagent-1971.apk.enc",
+  "sha256": "f5390aaa00090b8ba15aabd5eab6b39f94bf4e59bd1a614a9a81ff290b431204",
+  "size": 2929678,
+  "notes": "Core: stop copying the Chat's sub-agents every second (the Pi's idle growth) (#7)"
 }

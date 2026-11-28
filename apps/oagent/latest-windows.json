@@ -1,8 +1,8 @@
 {
-  "versionCode": 1957,
-  "versionName": "0.1.1957",
-  "exe": "OAgent-1957.exe.enc",
-  "sha256": "964a8301366012ba8eac3ccb9df5584b173073a95ade93d49eeb72d2a6d8bdaf",
-  "size": 7053824,
-  "notes": "Phone: release 0.1.1957 (from 67a90a5e, olang master 0529233, 0 bl mulAdd): the Pi core's send queues reuse their buffers (its third memory leak: large API answers); audit keeps 2000 characters of a request body"
+  "versionCode": 1971,
+  "versionName": "0.1.1971",
+  "exe": "OAgent-1971.exe.enc",
+  "sha256": "e4751e018104baacf1521d695a6c216762bc93fed7c7e0c5a1d693650adf5831",
+  "size": 7046144,
+  "notes": "Phone: release 0.1.1971 (from 399553e0, olang master 0529233, 0 bl mulAdd): the Pi core no longer copies the chat's sub-agent transcripts every second (its idle memory growth)"
 }
