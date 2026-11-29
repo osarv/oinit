@@ -1,8 +1,8 @@
 {
-  "versionCode": 1971,
-  "versionName": "0.1.1971",
-  "exe": "OAgent-1971.exe.enc",
-  "sha256": "5882fe3e162721be3b014a80028e8d74dae0490a521a9fa26237becd042ae5a4",
+  "versionCode": 1976,
+  "versionName": "0.1.1976",
+  "exe": "OAgent-1976.exe.enc",
+  "sha256": "19c442b2f613fadea9a381355d4c99ff4bda8fcf8e72f1bda655c902ddae5626",
   "size": 8266752,
-  "notes": "Phone: release 0.1.1971 (from 399553e0, olang master fef9da9, 0 bl mulAdd): built with olang master fef9da9 (early freeing in the core again: 174 more release points)"
+  "notes": "Phone: release 0.1.1976 (from aa0faad4, olang master fef9da9, 0 bl mulAdd): built with olang master fef9da9 (early freeing in the core again: 174 more release points)"
 }

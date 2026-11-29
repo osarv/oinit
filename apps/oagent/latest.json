@@ -1,8 +1,8 @@
 {
-  "versionCode": 1971,
-  "versionName": "0.1.1971",
-  "apk": "oagent-1971.apk.enc",
-  "sha256": "f4ee9b122f265fab066bbbf928aae0289fb094e6fc3983e780994f574156a5ba",
+  "versionCode": 1976,
+  "versionName": "0.1.1976",
+  "apk": "oagent-1976.apk.enc",
+  "sha256": "dfb869eb762c455601755907096383bcca64cd64f5dd4fb96412674893415df4",
   "size": 3220494,
-  "notes": "Core: stop copying the Chat's sub-agents every second (the Pi's idle growth) (#7)"
+  "notes": "Core: hand-off notes the Pi's idle memory now flat"
 }
