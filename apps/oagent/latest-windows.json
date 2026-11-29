@@ -1,8 +1,8 @@
 {
-  "versionCode": 1976,
-  "versionName": "0.1.1976",
-  "exe": "OAgent-1976.exe.enc",
-  "sha256": "19c442b2f613fadea9a381355d4c99ff4bda8fcf8e72f1bda655c902ddae5626",
-  "size": 8266752,
-  "notes": "Phone: release 0.1.1976 (from aa0faad4, olang master fef9da9, 0 bl mulAdd): built with olang master fef9da9 (early freeing in the core again: 174 more release points)"
+  "versionCode": 1985,
+  "versionName": "0.1.1985",
+  "exe": "OAgent-1985.exe.enc",
+  "sha256": "5d7c38cebae3b5514a80764fe0159f0786f3b2bf11d14dbbc3e5a696f50aead1",
+  "size": 7046144,
+  "notes": "Phone: release 0.1.1985 (from 2e2c5e71, olang master 0529233, 0 bl mulAdd): built with olang master 0529233 again (fef9da9 made the phone's drawer 4x slower: 17 ms against 4.5); an update that did not install now says so"
 }

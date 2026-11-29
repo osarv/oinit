@@ -1,8 +1,8 @@
 {
-  "versionCode": 1976,
-  "versionName": "0.1.1976",
-  "apk": "oagent-1976.apk.enc",
-  "sha256": "dfb869eb762c455601755907096383bcca64cd64f5dd4fb96412674893415df4",
-  "size": 3220494,
-  "notes": "Core: hand-off notes the Pi's idle memory now flat"
+  "versionCode": 1985,
+  "versionName": "0.1.1985",
+  "apk": "oagent-1985.apk.enc",
+  "sha256": "8f170087dd8dffdc16d246601a755971a7c1f3b9edf1d7e8f92b6c1e449f6258",
+  "size": 2929678,
+  "notes": "Phone: 6 device reports copied from the report issue"
 }
