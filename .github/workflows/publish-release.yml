@@ -1,0 +1,35 @@
+# Publishes release files to GitHub Releases, so they need not live in master's history.
+# A release is pushed (forced) to the branch `release-staging` with its files under apps/<product>/ and the product's
+# latest json; this workflow puts them on a fixed tag per product, replacing what was there:
+#   apps/oagent       -> tag oagent-latest      (latest.json, latest-windows.json, the .apk.enc and .exe.enc files)
+#   apps/oagent/pi    -> tag oagent-pi-latest   (latest-pi.json, the core .enc)
+#   apps/oterm        -> tag oterm-latest       (latest-windows.json, OTerm-N.exe)
+# Download URL: https://github.com/osarv/oinit/releases/download/<tag>/<file>  (public, no token, no API).
+# Force-push release-staging each time, so old files are not kept in history.
+name: publish-release
+on:
+  push:
+    branches: [release-staging]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          publish() { # dir tag title
+            dir=$1; tag=$2; title=$3
+            files=$(find "$dir" -maxdepth 1 -type f)
+            [ -n "$files" ] || return 0
+            gh release view "$tag" > /dev/null 2>&1 || gh release create "$tag" --title "$title" --notes "Encrypted release files; read by the app's updater." --target "$GITHUB_SHA"
+            for a in $(gh release view "$tag" --json assets --jq '.assets[].name'); do gh release delete-asset "$tag" "$a" --yes; done
+            # shellcheck disable=SC2086
+            gh release upload "$tag" $files --clobber
+          }
+          publish apps/oagent oagent-latest "OAgent (latest)"
+          publish apps/oagent/pi oagent-pi-latest "OAgent Pi core (latest)"
+          publish apps/oterm oterm-latest "OTerm (latest)"
