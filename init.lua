@@ -7,6 +7,7 @@ vim.cmd.colorscheme("torte")
 
 local o = vim.opt
 o.mouse = "a"
+o.clipboard = "unnamedplus" -- every yank, delete and put uses the system clipboard (Windows, X11, Wayland, macOS; OSC 52 over SSH)
 o.tabstop = 4
 o.shiftwidth = 4
 o.softtabstop = 4
