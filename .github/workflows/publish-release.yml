@@ -23,6 +23,7 @@ jobs:
         run: |
           publish() { # dir tag title
             dir=$1; tag=$2; title=$3
+            [ -d "$dir" ] || return 0
             files=$(find "$dir" -maxdepth 1 -type f)
             [ -n "$files" ] || return 0
             gh release view "$tag" > /dev/null 2>&1 || gh release create "$tag" --title "$title" --notes "Encrypted release files; read by the app's updater." --target "$GITHUB_SHA"
@@ -34,6 +35,7 @@ jobs:
           publish apps/oagent/pi oagent-pi-latest "OAgent Pi core (latest)"
           publish apps/oterm oterm-latest "OTerm (latest)"
       - name: Point the tags at an empty commit
+        if: always()
         # a tag that points at the commit holding the release files would make every clone download them
         run: |
           export GIT_AUTHOR_NAME=release GIT_AUTHOR_EMAIL=release@users.noreply.github.com GIT_COMMITTER_NAME=release GIT_COMMITTER_EMAIL=release@users.noreply.github.com
