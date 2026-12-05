@@ -24,8 +24,10 @@
 #             with clang and the libraries it needs; its prompt edits in vi mode (x86_64 Linux only, skipped
 #             elsewhere)
 #   jupyter   JupyterLab, with olang as a kernel (after olang; skipped where olang is)
+#   ssh       an SSH key, ~/.ssh/id_ed25519 (ed25519, no passphrase, named user@host), made only where there is none;
+#             its public key printed, to add to the machines you log in to (the private key never leaves this one)
 
-all="upgrade build git neovim gdb olang jupyter"
+all="upgrade build git neovim gdb olang jupyter ssh"
 cd "$(dirname "$0")" || exit 1
 
 arch=$(uname -m)
@@ -158,6 +160,18 @@ jupyter() {
     command -v pipx > /dev/null 2>&1 || { note "jupyter needs pipx"; return 1; }
     pipx install jupyterlab
     ~/.local/bin/olang serve jupyter -install
+}
+
+ssh() {
+    command -v ssh-keygen > /dev/null 2>&1 || apt_ install openssh-client
+    command -v ssh-keygen > /dev/null 2>&1 || { note "ssh needs ssh-keygen (openssh-client)"; return 1; }
+    if [ ! -f ~/.ssh/id_ed25519 ]; then
+        mkdir -p ~/.ssh && chmod 700 ~/.ssh
+        ssh-keygen -q -t ed25519 -N "" -C "$(id -un)@$(hostname)" -f ~/.ssh/id_ed25519 || return 1
+        echo "A new SSH key was made: ~/.ssh/id_ed25519"
+    fi
+    echo "Your public key (add it to ~/.ssh/authorized_keys on the machines you log in to):"
+    cat ~/.ssh/id_ed25519.pub
 }
 
 targets="${*:-$all}"
