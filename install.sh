@@ -26,8 +26,12 @@
 #   jupyter   JupyterLab, with olang as a kernel (after olang; skipped where olang is)
 #   ssh       an SSH key, ~/.ssh/id_ed25519 (ed25519, no passphrase, named user@host), made only where there is none;
 #             its public key printed, to add to the machines you log in to (the private key never leaves this one)
+#   core      in the Odysx app's terminal: pairs the app with your OAgent core. ODYSX_CORE names it as ssh does
+#             (user@host or a Host of ~/.ssh/config); over SSH (with the key above) the core makes a one-time code and
+#             hands it to the app, which asks you to confirm before it pairs. Skipped with a note where ODYSX_CORE is
+#             not set
 
-all="upgrade build git neovim gdb olang jupyter ssh"
+all="upgrade build git neovim gdb olang jupyter ssh core"
 cd "$(dirname "$0")" || exit 1
 
 arch=$(uname -m)
@@ -172,6 +176,13 @@ ssh() {
     fi
     echo "Your public key (add it to ~/.ssh/authorized_keys on the machines you log in to):"
     cat ~/.ssh/id_ed25519.pub
+}
+
+core() {
+    [ -n "$ODYSX_CORE" ] || { note "core skipped: set ODYSX_CORE (user@host of your OAgent core) to pair the app with it"; return 0; }
+    command -v ssh > /dev/null 2>&1 || apt_ install openssh-client
+    # the core prints an OSC 7701 escape the app's terminal reads; the address is the one this connection reached
+    command ssh -o StrictHostKeyChecking=accept-new "$ODYSX_CORE" 'PATH="$HOME/bin:$PATH" oagent-core pair --app'
 }
 
 targets="${*:-$all}"
