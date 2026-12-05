@@ -1,0 +1,8 @@
+{
+  "versionCode": 2458,
+  "versionName": "0.1.2458",
+  "apk": "Odysx-2458.apk.enc",
+  "sha256": "04f0a37c5025ea05facdf4d11716b3376bab9aa189e978d4dace4099819e539c",
+  "size": 3408910,
+  "notes": "Apps: keys arrive through key sync (named, kept by the engine), a refused key is asked for from the core and peers; the op-log key sync is gone; locks pinned to oagent 92eeb32 (#35)"
+}

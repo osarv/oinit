@@ -1,0 +1,8 @@
+{
+  "versionCode": 2458,
+  "versionName": "0.1.2458",
+  "exe": "Odysx-2458.exe.enc",
+  "sha256": "27c72375720971a7ff093717d136ec0b21214c7f449f9ef00a67268e36e6daa9",
+  "size": 8951296,
+  "notes": "Phone: release 0.1.2458 (olang master 76b769f): keys arrive through key sync; a refused key is asked for from the core and peers"
+}
