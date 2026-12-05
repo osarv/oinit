@@ -42,3 +42,15 @@ vim.api.nvim_create_autocmd("FileType", {
 
 -- diagnostics written at the end of their line, as before Neovim 0.11 (which turned that off by default)
 vim.diagnostic.config({ virtual_text = true })
+
+-- a file opened again starts where the cursor was when it was last left (the '" mark kept in ShaDa), not at the top;
+-- not for commit messages and the like, which are new text each time
+vim.api.nvim_create_autocmd("BufReadPost", {
+  callback = function(ev)
+    if vim.tbl_contains({ "gitcommit", "gitrebase", "svn", "hgcommit" }, vim.bo[ev.buf].filetype) then return end
+    local mark = vim.api.nvim_buf_get_mark(ev.buf, '"')
+    if mark[1] > 1 and mark[1] <= vim.api.nvim_buf_line_count(ev.buf) then
+      pcall(vim.api.nvim_win_set_cursor, 0, mark)
+    end
+  end,
+})
