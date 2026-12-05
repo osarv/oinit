@@ -8,7 +8,7 @@ git clone https://github.com/osarv/oinit && cd oinit
 ./install.sh neovim gdb     # only these
 ```
 
-The targets (`upgrade build git neovim gdb olang jupyter ssh`) are described at the top of `install.sh`.
+The targets (`upgrade build git neovim gdb olang jupyter ssh core`) are described at the top of `install.sh`.
 
 ## Where it works
 
@@ -28,3 +28,11 @@ and with neither the `apt` steps are skipped with a note and Neovim goes into `~
 Once OAgent is installed it keeps the package list and the dotfiles (`.gitconfig`, `.config/nvim`, ...) in step across
 your devices. oinit is the bootstrap that gets a fresh machine to that point; it is not run again to keep things
 current.
+
+## Pairing the Odysx app with your core
+
+In the app's Terminal tab, once your public key (printed by the `ssh` target) is in the core's `~/.ssh/authorized_keys`:
+
+    ODYSX_CORE=pi@192.168.1.20 ./install.sh core
+
+The core makes a one-time code and hands it to the app; the app asks you to confirm, then pairs.
