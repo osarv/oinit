@@ -8,7 +8,7 @@ git clone https://github.com/osarv/oinit && cd oinit
 ./install.sh neovim gdb     # only these
 ```
 
-The targets (`upgrade build git neovim gdb olang jupyter`) are described at the top of `install.sh`.
+The targets (`upgrade build git neovim gdb olang jupyter ssh`) are described at the top of `install.sh`.
 
 ## Where it works
 
