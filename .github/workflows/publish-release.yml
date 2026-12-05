@@ -1,7 +1,8 @@
 # Publishes release files to GitHub Releases, so they need not live in master's history.
 # A release is pushed (forced) to the branch `release-staging` with its files under apps/<product>/ and the product's
 # latest json; this workflow puts them on a fixed tag per product, replacing what was there:
-#   apps/oagent       -> tag oagent-latest      (latest.json, latest-windows.json, the .apk.enc and .exe.enc files)
+#   apps/odysx        -> tag odysx-latest       (latest.json, latest-windows.json, Odysx-N.apk.enc, Odysx-N.exe.enc)
+#   apps/oagent       -> tag oagent-latest      (the same files, for installs from before the rename; dropped once they have updated)
 #   apps/oagent/pi    -> tag oagent-pi-latest   (latest-pi.json, the core .enc)
 #   apps/oterm        -> tag oterm-latest       (latest-windows.json, OTerm-N.exe)
 # Download URL: https://github.com/osarv/oinit/releases/download/<tag>/<file>  (public, no token, no API).
@@ -31,6 +32,7 @@ jobs:
             # shellcheck disable=SC2086
             gh release upload "$tag" $files --clobber
           }
+          publish apps/odysx odysx-latest "Odysx (latest)"
           publish apps/oagent oagent-latest "OAgent (latest)"
           publish apps/oagent/pi oagent-pi-latest "OAgent Pi core (latest)"
           publish apps/oterm oterm-latest "OTerm (latest)"
@@ -40,6 +42,6 @@ jobs:
         run: |
           export GIT_AUTHOR_NAME=release GIT_AUTHOR_EMAIL=release@users.noreply.github.com GIT_COMMITTER_NAME=release GIT_COMMITTER_EMAIL=release@users.noreply.github.com
           empty=$(git commit-tree 4b825dc642cb6eb9a060e54bf8d69288fbee4904 -m "release tag")
-          for tag in oagent-latest oagent-pi-latest oterm-latest; do
+          for tag in odysx-latest oagent-latest oagent-pi-latest oterm-latest; do
             git push --force origin "$empty:refs/tags/$tag"
           done
