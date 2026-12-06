@@ -28,9 +28,19 @@ jobs:
             files=$(find "$dir" -maxdepth 1 -type f)
             [ -n "$files" ] || return 0
             gh release view "$tag" > /dev/null 2>&1 || gh release create "$tag" --title "$title" --notes "Encrypted release files; read by the app's updater." --target "$GITHUB_SHA"
-            for a in $(gh release view "$tag" --json assets --jq '.assets[].name'); do gh release delete-asset "$tag" "$a" --yes; done
+            # new files first, the latest json last (each replaced in place), old files removed only after: the
+            # updaters never see a missing latest json or a json naming a file not uploaded yet
+            keep=" "
+            for f in $files; do keep="$keep$(basename "$f") "; done
+            data=$(echo "$files" | grep -v '\.json$' || true)
+            json=$(echo "$files" | grep '\.json$' || true)
             # shellcheck disable=SC2086
-            gh release upload "$tag" $files --clobber
+            [ -z "$data" ] || gh release upload "$tag" $data --clobber
+            # shellcheck disable=SC2086
+            [ -z "$json" ] || gh release upload "$tag" $json --clobber
+            for a in $(gh release view "$tag" --json assets --jq '.assets[].name'); do
+              case "$keep" in *" $a "*) ;; *) gh release delete-asset "$tag" "$a" --yes ;; esac
+            done
           }
           publish apps/odysx odysx-latest "Odysx (latest)"
           publish apps/oagent oagent-latest "OAgent (latest)"
