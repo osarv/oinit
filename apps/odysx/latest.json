@@ -1,0 +1,8 @@
+{
+  "versionCode": 2577,
+  "versionName": "0.1.2577",
+  "apk": "Odysx-2577.apk.enc",
+  "sha256": "a5f3c68433c9cdc85a9a4e4027ea07fec8abee8dc85dc2ee261479f5e702eeb3",
+  "size": 3580942,
+  "notes": "Phone: the perf report says which handler held the main thread over 24 ms, and in which step (#120)"
+}
