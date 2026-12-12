@@ -1,8 +1,8 @@
 {
-  "versionCode": 2577,
-  "versionName": "0.1.2577",
-  "apk": "Odysx-2577.apk.enc",
-  "sha256": "a5f3c68433c9cdc85a9a4e4027ea07fec8abee8dc85dc2ee261479f5e702eeb3",
-  "size": 3580942,
-  "notes": "Phone: the perf report says which handler held the main thread over 24 ms, and in which step (#120)"
+  "versionCode": 2578,
+  "versionName": "0.1.2578",
+  "apk": "Odysx-2578.apk.enc",
+  "sha256": "d0370a2c426cc4645bcdbc8f7acc214806a14a86df4ee2e82b371cb89b18f0a2",
+  "size": 3658766,
+  "notes": "App: pin oagent 6a7fd49 (chat relayout no longer quadratic) (#121)"
 }

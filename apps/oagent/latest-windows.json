@@ -1,8 +1,8 @@
 {
-  "versionCode": 2577,
-  "versionName": "0.1.2577",
-  "exe": "Odysx-2577.exe.enc",
-  "sha256": "a853d17f6b7629801e1d8437a1be5daf663c31aae54fe13d3df48c2154ac9069",
-  "size": 9696256,
-  "notes": "Phone: release 0.1.2577 (olang master 76b769f): core link kept through short leaves; tabs reopen where left; Wake PC"
+  "versionCode": 2578,
+  "versionName": "0.1.2578",
+  "exe": "Odysx-2578.exe.enc",
+  "sha256": "78fc79bceb0323f9153d5c4fd96449a21db5a26db3e29514ee99072dfb88939b",
+  "size": 9910272,
+  "notes": "Phone: release 0.1.2578 (oagent 6a7fd49): smoother chat, timing report"
 }
