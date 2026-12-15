@@ -1,0 +1,8 @@
+{
+  "versionCode": 3183,
+  "versionName": "0.1.3183",
+  "exe": "Odysx-3183.exe.enc",
+  "sha256": "36c216e11d42809eb287eaf94e21740495f69f0713ab59c5f051ca9cc72a5889",
+  "size": 10964992,
+  "notes": "Phone: release 0.1.3183 (olang master 76b769f): dictation fixes, Swedish dictation, Claude Code tab, keyboard rotation fix, start stall fixed"
+}
