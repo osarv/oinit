@@ -1,8 +1,8 @@
 {
-  "versionCode": 3183,
-  "versionName": "0.1.3183",
-  "apk": "Odysx-3183.apk.enc",
-  "sha256": "7fed6ea33a093deae50bd4bb795bcf137cb12d954bd206bf68458ac68a20cf53",
-  "size": 4785228,
-  "notes": "Locks: oagent 190d7a96, qrcode d72a3de0 (send arrow, media without cards, tidier camera page)"
+  "versionCode": 3269,
+  "versionName": "0.1.3269",
+  "apk": "Odysx-3269.apk.enc",
+  "sha256": "d8eb57179312a85e49bcbb9d1e928136f82ca8725780e21c66439d2ead76ba18",
+  "size": 4793420,
+  "notes": "Chat: no more request body is not valid JSON in long chats, clearer failure report; keyboard: wider space key, 123 and Enter as wide as Shift and Delete"
 }
