@@ -1,8 +1,8 @@
 {
-  "versionCode": 3183,
-  "versionName": "0.1.3183",
-  "exe": "Odysx-3183.exe.enc",
-  "sha256": "36c216e11d42809eb287eaf94e21740495f69f0713ab59c5f051ca9cc72a5889",
-  "size": 10964992,
-  "notes": "Phone: release 0.1.3183 (olang master 76b769f): dictation fixes, Swedish dictation, Claude Code tab, keyboard rotation fix, start stall fixed"
+  "versionCode": 3269,
+  "versionName": "0.1.3269",
+  "exe": "Odysx-3269.exe.enc",
+  "sha256": "4c0ca4d31646d0b8f32971d7ff151855dd15c11e81011e7958241e6c52b1d49f",
+  "size": 11174400,
+  "notes": "Phone: release 0.1.3269 (oagent abf7b87a): desktop follows the phone's version"
 }
