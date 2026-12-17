@@ -1,7 +1,7 @@
 {
-  "version": "0.1.3183",
-  "bin": "oagent-core-0.1.3183.enc",
-  "sha256": "ce97494ee3b0d3fe3d599aed169601ab033445fc8abe65feaa8e7a7df174f793",
-  "size": 4570304,
-  "sig": "e714e86b799b57c0cb06a3f29d1a52bc48f3bc570db9de49b4a392480dc76b47cb55425bd906efaca9d8313408cbe1b2f52cc253bc66e2ee5bc2587419de5108"
+  "version": "0.1.3269",
+  "bin": "oagent-core-0.1.3269.enc",
+  "sha256": "e6c37947c017d7144aa15e462eba9ddf15827d0d99acbaed8ee64760629abb84",
+  "size": 4701376,
+  "sig": "dc8429e7ce41fa087887dafada21de11af24e203ab82a2a754b964e08d841acf36a2b848ad18a0fbba2b785c25b795a0f9b9b2dd2989106c5af70625a2465f09"
 }
