@@ -1,8 +1,8 @@
 {
-  "versionCode": 3269,
-  "versionName": "0.1.3269",
-  "apk": "Odysx-3269.apk.enc",
-  "sha256": "d8eb57179312a85e49bcbb9d1e928136f82ca8725780e21c66439d2ead76ba18",
-  "size": 4793420,
-  "notes": "Chat: no more request body is not valid JSON in long chats, clearer failure report; keyboard: wider space key, 123 and Enter as wide as Shift and Delete"
+  "versionCode": 3293,
+  "versionName": "0.1.3293",
+  "apk": "Odysx-3293.apk.enc",
+  "sha256": "4e6153d2d796804bcad532a2d6cb5dfa12e650c99c8dbb86fd76c84b2ca6527d",
+  "size": 5084236,
+  "notes": "App: oagent 92c21414 (no on-screen player: the mini player is gone, Allow media control in Settings > Media; a search is said to play only when it does)"
 }
