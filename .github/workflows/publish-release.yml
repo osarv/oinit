@@ -36,8 +36,17 @@ jobs:
             json=$(echo "$files" | grep '\.json$' || true)
             # shellcheck disable=SC2086
             [ -z "$data" ] || gh release upload "$tag" $data --clobber
-            # shellcheck disable=SC2086
-            [ -z "$json" ] || gh release upload "$tag" $json --clobber
+            # a json is uploaded as NAME.next, then swapped in by a rename: --clobber deletes the served file before
+            # it uploads, so an updater reading during the upload got a 404 (seen 2026-12-21 12:36 UTC); the swap
+            # leaves only the gap between one delete and one rename call
+            for j in $json; do
+              n=$(basename "$j")
+              cp "$j" "$RUNNER_TEMP/$n.next"
+              gh release upload "$tag" "$RUNNER_TEMP/$n.next" --clobber
+              id=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq ".assets[] | select(.name == \"$n.next\") | .id")
+              gh release delete-asset "$tag" "$n" --yes 2>/dev/null || true
+              gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/assets/$id" -f name="$n" > /dev/null
+            done
             for a in $(gh release view "$tag" --json assets --jq '.assets[].name'); do
               case "$keep" in *" $a "*) ;; *) gh release delete-asset "$tag" "$a" --yes ;; esac
             done
