@@ -22,6 +22,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          kind() { echo "$1" | sed 's/[0-9][0-9.]*[0-9]/N/'; } # a file's name without its version
           publish() { # dir tag title
             dir=$1; tag=$2; title=$3
             [ -d "$dir" ] || return 0
@@ -47,7 +48,18 @@ jobs:
               gh release delete-asset "$tag" "$n" --yes 2>/dev/null || true
               gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/assets/$id" -f name="$n" > /dev/null
             done
-            for a in $(gh release view "$tag" --json assets --jq '.assets[].name'); do
+            # the release before this one stays too, one file of each kind: an app that read the json just before the
+            # swap still asks for it (a phone got a 404 for 0.1.3451 on 2026-12-22 as 0.1.3454 came)
+            names=$(gh release view "$tag" --json assets --jq '.assets[].name' | sort -V)
+            for f in $data; do
+              n=$(basename "$f")
+              prev=""
+              for a in $names; do
+                if [ "$a" != "$n" ] && [ "$(kind "$a")" = "$(kind "$n")" ]; then prev=$a; fi
+              done
+              keep="$keep$prev "
+            done
+            for a in $names; do
               case "$keep" in *" $a "*) ;; *) gh release delete-asset "$tag" "$a" --yes ;; esac
             done
           }
