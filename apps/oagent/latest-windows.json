@@ -1,0 +1,8 @@
+{
+  "versionCode": 3774,
+  "versionName": "0.1.3774",
+  "exe": "Odysx-3774.exe.enc",
+  "sha256": "8cd1acfe9849b8d33f5872167b70dba08b00e2d33cb4d05dcb02e076d8d8f6cf",
+  "size": 16316416,
+  "notes": "Phone: release 0.1.3774 (olang master 98dc1a5): Forms stay still when the keyboard opens; Sound and video page; Clock panes; pictures from phone or PC; web AI panes removed; less memory on the PC; task work"
+}
