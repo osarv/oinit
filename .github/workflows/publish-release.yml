@@ -36,7 +36,14 @@ jobs:
             data=$(echo "$files" | grep -v '\.json$' || true)
             json=$(echo "$files" | grep '\.json$' || true)
             # shellcheck disable=SC2086
-            [ -z "$data" ] || gh release upload "$tag" $data --clobber
+            # a file the release already holds with these bytes (a target a release did not rebuild) is left alone:
+            # --clobber deletes the served file before it uploads
+            have=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq '.assets[] | .name + " " + (.digest // "")')
+            new=""
+            for f in $data; do
+              echo "$have" | grep -qxF "$(basename "$f") sha256:$(sha256sum "$f" | cut -d' ' -f1)" || new="$new $f"
+            done
+            [ -z "$new" ] || gh release upload "$tag" $new --clobber
             # a json is uploaded as NAME.next, then swapped in by a rename: --clobber deletes the served file before
             # it uploads, so an updater reading during the upload got a 404 (seen 2026-12-21 12:36 UTC); the swap
             # leaves only the gap between one delete and one rename call
