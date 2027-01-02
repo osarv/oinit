@@ -1,0 +1,8 @@
+{
+  "versionCode": 4244,
+  "versionName": "0.1.4244",
+  "exe": "Odysx-4244.exe.enc",
+  "sha256": "5b04feecf21cf413197ec9e63f4d91822bc8470ba49cb2553615d518dd77f1f5",
+  "size": 27547136,
+  "notes": "Phone: release 0.1.4244 (olang master 12749ff1): fix: Tasks no longer lists a Claude VM task as running when it has not reported for a day"
+}
